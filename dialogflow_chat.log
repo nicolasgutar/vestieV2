@@ -1,0 +1,783 @@
+2025-10-16 12:58:46,241 - __main__ - INFO - === INICIANDO APLICACIÓN DE CHAT ===
+2025-10-16 12:58:46,242 - __main__ - INFO - Versión con logging detallado para diagnóstico
+2025-10-16 12:58:46,242 - __main__ - INFO - Inicializando ChatApp...
+2025-10-16 12:58:46,242 - dialogflow_client - INFO - Inicializando DialogflowCXChatbot...
+2025-10-16 12:58:46,242 - dialogflow_client - INFO - Variables de entorno cargadas:
+2025-10-16 12:58:46,242 - dialogflow_client - INFO -   PROJECT_ID: hackathonnvidia
+2025-10-16 12:58:46,244 - dialogflow_client - INFO -   LOCATION_ID: us-central1
+2025-10-16 12:58:46,244 - dialogflow_client - INFO -   AGENT_ID: VestieV2
+2025-10-16 12:58:46,245 - dialogflow_client - INFO -   LANGUAGE_CODE: en-us
+2025-10-16 12:58:46,246 - dialogflow_client - INFO -   REQUEST_TIMEOUT: 30s
+2025-10-16 12:58:46,246 - dialogflow_client - INFO -   MAX_RETRIES: 3
+2025-10-16 12:58:46,246 - dialogflow_client - INFO - Agent path construido: projects/hackathonnvidia/locations/us-central1/agents/VestieV2
+2025-10-16 12:58:46,247 - dialogflow_client - INFO - Inicializando session client...
+2025-10-16 12:58:46,247 - dialogflow_client - INFO - Parseando agent path: projects/hackathonnvidia/locations/us-central1/agents/VestieV2
+2025-10-16 12:58:46,248 - dialogflow_client - INFO - Location extraída: us-central1
+2025-10-16 12:58:46,248 - dialogflow_client - INFO - Configurando endpoint regional: us-central1-dialogflow.googleapis.com:443
+2025-10-16 12:58:46,248 - dialogflow_client - INFO - Creando SessionsClient...
+2025-10-16 12:58:49,216 - dialogflow_client - INFO - SessionsClient creado correctamente en 2.97s
+2025-10-16 12:58:49,217 - dialogflow_client - INFO - Session path creado: projects/hackathonnvidia/locations/us-central1/agents/VestieV2/sessions/936cbbd3-df6c-4a99-8932-a30b18d31ef9
+2025-10-16 12:58:49,217 - dialogflow_client - INFO - DialogflowCXChatbot inicializado correctamente
+2025-10-16 12:58:49,218 - __main__ - INFO - ChatApp inicializada correctamente en 2.98s
+2025-10-16 12:58:49,218 - __main__ - INFO - Creando interfaz Gradio...
+2025-10-16 12:58:49,346 - __main__ - INFO - Interfaz Gradio creada correctamente
+2025-10-16 12:58:49,346 - __main__ - INFO - Lanzando interfaz Gradio...
+2025-10-16 12:58:49,347 - __main__ - INFO - URL: http://127.0.0.1:7860
+2025-10-16 12:58:49,347 - __main__ - INFO - Logs se guardan en: dialogflow_chat.log
+2025-10-16 12:59:24,201 - __main__ - INFO - === INICIANDO APLICACIÓN DE CHAT ===
+2025-10-16 12:59:24,201 - __main__ - INFO - Versión con logging detallado para diagnóstico
+2025-10-16 12:59:24,201 - __main__ - INFO - Inicializando ChatApp...
+2025-10-16 12:59:24,202 - dialogflow_client - INFO - Inicializando DialogflowCXChatbot...
+2025-10-16 12:59:24,202 - dialogflow_client - INFO - Variables de entorno cargadas:
+2025-10-16 12:59:24,202 - dialogflow_client - INFO -   PROJECT_ID: hackathonnvidia
+2025-10-16 12:59:24,202 - dialogflow_client - INFO -   LOCATION_ID: us-central1
+2025-10-16 12:59:24,203 - dialogflow_client - INFO -   AGENT_ID: 7af02656-58ba-41fa-af53-4de499ac6a5b
+2025-10-16 12:59:24,203 - dialogflow_client - INFO -   LANGUAGE_CODE: en-us
+2025-10-16 12:59:24,203 - dialogflow_client - INFO -   REQUEST_TIMEOUT: 30s
+2025-10-16 12:59:24,203 - dialogflow_client - INFO -   MAX_RETRIES: 3
+2025-10-16 12:59:24,203 - dialogflow_client - INFO - Agent path construido: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b
+2025-10-16 12:59:24,203 - dialogflow_client - INFO - Inicializando session client...
+2025-10-16 12:59:24,203 - dialogflow_client - INFO - Parseando agent path: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b
+2025-10-16 12:59:24,204 - dialogflow_client - INFO - Location extraída: us-central1
+2025-10-16 12:59:24,204 - dialogflow_client - INFO - Configurando endpoint regional: us-central1-dialogflow.googleapis.com:443
+2025-10-16 12:59:24,204 - dialogflow_client - INFO - Creando SessionsClient...
+2025-10-16 12:59:26,347 - dialogflow_client - INFO - SessionsClient creado correctamente en 2.14s
+2025-10-16 12:59:26,348 - dialogflow_client - INFO - Session path creado: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b/sessions/7adb1daa-bdd2-420b-8aa7-1ccef8dbe75b
+2025-10-16 12:59:26,348 - dialogflow_client - INFO - DialogflowCXChatbot inicializado correctamente
+2025-10-16 12:59:26,348 - __main__ - INFO - ChatApp inicializada correctamente en 2.15s
+2025-10-16 12:59:26,349 - __main__ - INFO - Creando interfaz Gradio...
+2025-10-16 12:59:26,448 - __main__ - INFO - Interfaz Gradio creada correctamente
+2025-10-16 12:59:26,449 - __main__ - INFO - Lanzando interfaz Gradio...
+2025-10-16 12:59:26,449 - __main__ - INFO - URL: http://127.0.0.1:7860
+2025-10-16 12:59:26,449 - __main__ - INFO - Logs se guardan en: dialogflow_chat.log
+2025-10-16 12:59:55,018 - __main__ - INFO - Procesando mensaje del usuario: 'Hi' (Historia: 0 mensajes)
+2025-10-16 12:59:55,019 - __main__ - INFO - Enviando mensaje a DialogflowCXChatbot...
+2025-10-16 12:59:55,021 - dialogflow_client - INFO - Procesando mensaje: 'Hi'
+2025-10-16 12:59:55,021 - dialogflow_client - INFO - Session path: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b/sessions/7adb1daa-bdd2-420b-8aa7-1ccef8dbe75b
+2025-10-16 12:59:55,021 - dialogflow_client - WARNING - Sistema Windows detectado - timeout por signal no disponible
+2025-10-16 12:59:55,021 - dialogflow_client - INFO - Enviando request a Dialogflow CX...
+2025-10-16 12:59:56,905 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 12:59:57,221 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 12:59:57,600 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 12:59:57,956 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 12:59:58,311 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 12:59:58,698 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 12:59:58,991 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 12:59:59,286 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:00:00,010 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:00:00,941 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:00:01,348 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:00:02,314 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:00:02,709 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:00:04,893 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:00:07,896 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:00:08,953 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:00:10,565 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:00:12,418 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:00:19,171 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:00:22,681 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:00:30,989 - grpc._plugin_wrapping - ERROR - AuthMetadataPluginCallback "<google.auth.transport.grpc.AuthMetadataPlugin object at 0x00000227EC11AB60>" raised exception!
+Traceback (most recent call last):
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\grpc\_plugin_wrapping.py", line 106, in __call__
+    self._metadata_plugin(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 95, in __call__
+    callback(self._get_authorization_headers(context), None)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\transport\grpc.py", line 81, in _get_authorization_headers
+    self._credentials.before_request(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 228, in before_request
+    self._blocking_refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\auth\credentials.py", line 191, in _blocking_refresh
+    self.refresh(request)
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+  File "C:\Users\57321\OneDrive - Universidad EIA\Investrio\vestiev2\cap\venv\lib\site-packages\google\oauth2\reauth.py", line 349, in refresh_grant
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: Reauthentication is needed. Please run `gcloud auth application-default login` to reauthenticate.
+2025-10-16 13:01:23,839 - __main__ - INFO - === INICIANDO APLICACIÓN DE CHAT ===
+2025-10-16 13:01:23,839 - __main__ - INFO - Versión con logging detallado para diagnóstico
+2025-10-16 13:01:23,839 - __main__ - INFO - Inicializando ChatApp...
+2025-10-16 13:01:23,839 - dialogflow_client - INFO - Inicializando DialogflowCXChatbot...
+2025-10-16 13:01:23,839 - dialogflow_client - INFO - Variables de entorno cargadas:
+2025-10-16 13:01:23,841 - dialogflow_client - INFO -   PROJECT_ID: hackathonnvidia
+2025-10-16 13:01:23,841 - dialogflow_client - INFO -   LOCATION_ID: us-central1
+2025-10-16 13:01:23,841 - dialogflow_client - INFO -   AGENT_ID: 7af02656-58ba-41fa-af53-4de499ac6a5b
+2025-10-16 13:01:23,842 - dialogflow_client - INFO -   LANGUAGE_CODE: en-us
+2025-10-16 13:01:23,842 - dialogflow_client - INFO -   REQUEST_TIMEOUT: 30s
+2025-10-16 13:01:23,842 - dialogflow_client - INFO -   MAX_RETRIES: 3
+2025-10-16 13:01:23,842 - dialogflow_client - INFO - Agent path construido: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b
+2025-10-16 13:01:23,842 - dialogflow_client - INFO - Inicializando session client...
+2025-10-16 13:01:23,842 - dialogflow_client - INFO - Parseando agent path: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b
+2025-10-16 13:01:23,843 - dialogflow_client - INFO - Location extraída: us-central1
+2025-10-16 13:01:23,843 - dialogflow_client - INFO - Configurando endpoint regional: us-central1-dialogflow.googleapis.com:443
+2025-10-16 13:01:23,843 - dialogflow_client - INFO - Creando SessionsClient...
+2025-10-16 13:01:26,001 - dialogflow_client - INFO - SessionsClient creado correctamente en 2.16s
+2025-10-16 13:01:26,001 - dialogflow_client - INFO - Session path creado: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b/sessions/367aa8b1-5cb3-4a4b-9716-193da6ea8f74
+2025-10-16 13:01:26,002 - dialogflow_client - INFO - DialogflowCXChatbot inicializado correctamente
+2025-10-16 13:01:26,002 - __main__ - INFO - ChatApp inicializada correctamente en 2.16s
+2025-10-16 13:01:26,002 - __main__ - INFO - Creando interfaz Gradio...
+2025-10-16 13:01:26,108 - __main__ - INFO - Interfaz Gradio creada correctamente
+2025-10-16 13:01:26,108 - __main__ - INFO - Lanzando interfaz Gradio...
+2025-10-16 13:01:26,109 - __main__ - INFO - URL: http://127.0.0.1:7860
+2025-10-16 13:01:26,109 - __main__ - INFO - Logs se guardan en: dialogflow_chat.log
+2025-10-16 13:01:27,577 - __main__ - INFO - Procesando mensaje del usuario: 'Hi' (Historia: 0 mensajes)
+2025-10-16 13:01:27,578 - __main__ - INFO - Enviando mensaje a DialogflowCXChatbot...
+2025-10-16 13:01:27,579 - dialogflow_client - INFO - Procesando mensaje: 'Hi'
+2025-10-16 13:01:27,579 - dialogflow_client - INFO - Session path: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b/sessions/367aa8b1-5cb3-4a4b-9716-193da6ea8f74
+2025-10-16 13:01:27,580 - dialogflow_client - WARNING - Sistema Windows detectado - timeout por signal no disponible
+2025-10-16 13:01:27,580 - dialogflow_client - INFO - Enviando request a Dialogflow CX...
+2025-10-16 13:01:27,739 - __main__ - INFO - Limpiando chat y reiniciando sesión...
+2025-10-16 13:01:27,740 - dialogflow_client - INFO - Sesión reiniciada: 367aa8b1-5cb3-4a4b-9716-193da6ea8f74 -> fd668b13-0c5b-41d0-8dce-56fec4eb6298
+2025-10-16 13:01:27,741 - __main__ - INFO - Sesión reiniciada correctamente
+2025-10-16 13:01:29,358 - dialogflow_client - ERROR - Error de API de Google en intento 1: 403 Dialogflow API has not been used in project vestieagent before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry. [reason: "SERVICE_DISABLED"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "dialogflow.googleapis.com"
+}
+metadata {
+  key: "serviceTitle"
+  value: "Dialogflow API"
+}
+metadata {
+  key: "containerInfo"
+  value: "vestieagent"
+}
+metadata {
+  key: "consumer"
+  value: "projects/vestieagent"
+}
+metadata {
+  key: "activationUrl"
+  value: "https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent"
+}
+, locale: "en-US"
+message: "Dialogflow API has not been used in project vestieagent before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+, links {
+  description: "Google developers console API activation"
+  url: "https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent"
+}
+]
+2025-10-16 13:01:29,359 - dialogflow_client - INFO - Intento 2/3
+2025-10-16 13:01:31,369 - dialogflow_client - WARNING - Sistema Windows detectado - timeout por signal no disponible
+2025-10-16 13:01:31,370 - dialogflow_client - INFO - Enviando request a Dialogflow CX...
+2025-10-16 13:01:32,142 - dialogflow_client - ERROR - Error de API de Google en intento 2: 403 Dialogflow API has not been used in project vestieagent before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry. [reason: "SERVICE_DISABLED"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "dialogflow.googleapis.com"
+}
+metadata {
+  key: "serviceTitle"
+  value: "Dialogflow API"
+}
+metadata {
+  key: "containerInfo"
+  value: "vestieagent"
+}
+metadata {
+  key: "consumer"
+  value: "projects/vestieagent"
+}
+metadata {
+  key: "activationUrl"
+  value: "https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent"
+}
+, locale: "en-US"
+message: "Dialogflow API has not been used in project vestieagent before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+, links {
+  description: "Google developers console API activation"
+  url: "https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent"
+}
+]
+2025-10-16 13:01:32,143 - dialogflow_client - INFO - Intento 3/3
+2025-10-16 13:01:34,144 - dialogflow_client - WARNING - Sistema Windows detectado - timeout por signal no disponible
+2025-10-16 13:01:34,144 - dialogflow_client - INFO - Enviando request a Dialogflow CX...
+2025-10-16 13:01:34,795 - dialogflow_client - ERROR - Error de API de Google en intento 3: 403 Dialogflow API has not been used in project vestieagent before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry. [reason: "SERVICE_DISABLED"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "dialogflow.googleapis.com"
+}
+metadata {
+  key: "serviceTitle"
+  value: "Dialogflow API"
+}
+metadata {
+  key: "containerInfo"
+  value: "vestieagent"
+}
+metadata {
+  key: "consumer"
+  value: "projects/vestieagent"
+}
+metadata {
+  key: "activationUrl"
+  value: "https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent"
+}
+, locale: "en-US"
+message: "Dialogflow API has not been used in project vestieagent before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+, links {
+  description: "Google developers console API activation"
+  url: "https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent"
+}
+]
+2025-10-16 13:01:34,796 - __main__ - INFO - Respuesta recibida del chatbot
+2025-10-16 13:01:34,798 - __main__ - INFO - Interacción completada en 7.22s
+2025-10-16 13:01:34,798 - __main__ - INFO - Historia actual: 1 mensajes
+2025-10-16 13:01:45,165 - __main__ - INFO - Procesando mensaje del usuario: 'Hi' (Historia: 0 mensajes)
+2025-10-16 13:01:45,165 - __main__ - INFO - Enviando mensaje a DialogflowCXChatbot...
+2025-10-16 13:01:45,165 - dialogflow_client - INFO - Procesando mensaje: 'Hi'
+2025-10-16 13:01:45,167 - dialogflow_client - INFO - Session path: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b/sessions/fd668b13-0c5b-41d0-8dce-56fec4eb6298
+2025-10-16 13:01:45,167 - dialogflow_client - WARNING - Sistema Windows detectado - timeout por signal no disponible
+2025-10-16 13:01:45,167 - dialogflow_client - INFO - Enviando request a Dialogflow CX...
+2025-10-16 13:01:45,806 - dialogflow_client - ERROR - Error de API de Google en intento 1: 403 Dialogflow API has not been used in project vestieagent before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry. [reason: "SERVICE_DISABLED"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "dialogflow.googleapis.com"
+}
+metadata {
+  key: "serviceTitle"
+  value: "Dialogflow API"
+}
+metadata {
+  key: "containerInfo"
+  value: "vestieagent"
+}
+metadata {
+  key: "consumer"
+  value: "projects/vestieagent"
+}
+metadata {
+  key: "activationUrl"
+  value: "https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent"
+}
+, locale: "en-US"
+message: "Dialogflow API has not been used in project vestieagent before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+, links {
+  description: "Google developers console API activation"
+  url: "https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent"
+}
+]
+2025-10-16 13:01:45,807 - dialogflow_client - INFO - Intento 2/3
+2025-10-16 13:01:47,816 - dialogflow_client - WARNING - Sistema Windows detectado - timeout por signal no disponible
+2025-10-16 13:01:47,816 - dialogflow_client - INFO - Enviando request a Dialogflow CX...
+2025-10-16 13:01:48,576 - dialogflow_client - ERROR - Error de API de Google en intento 2: 403 Dialogflow API has not been used in project vestieagent before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry. [reason: "SERVICE_DISABLED"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "dialogflow.googleapis.com"
+}
+metadata {
+  key: "serviceTitle"
+  value: "Dialogflow API"
+}
+metadata {
+  key: "containerInfo"
+  value: "vestieagent"
+}
+metadata {
+  key: "consumer"
+  value: "projects/vestieagent"
+}
+metadata {
+  key: "activationUrl"
+  value: "https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent"
+}
+, locale: "en-US"
+message: "Dialogflow API has not been used in project vestieagent before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+, links {
+  description: "Google developers console API activation"
+  url: "https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent"
+}
+]
+2025-10-16 13:01:48,577 - dialogflow_client - INFO - Intento 3/3
+2025-10-16 13:01:50,587 - dialogflow_client - WARNING - Sistema Windows detectado - timeout por signal no disponible
+2025-10-16 13:01:50,588 - dialogflow_client - INFO - Enviando request a Dialogflow CX...
+2025-10-16 13:01:51,332 - dialogflow_client - ERROR - Error de API de Google en intento 3: 403 Dialogflow API has not been used in project vestieagent before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry. [reason: "SERVICE_DISABLED"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "dialogflow.googleapis.com"
+}
+metadata {
+  key: "serviceTitle"
+  value: "Dialogflow API"
+}
+metadata {
+  key: "containerInfo"
+  value: "vestieagent"
+}
+metadata {
+  key: "consumer"
+  value: "projects/vestieagent"
+}
+metadata {
+  key: "activationUrl"
+  value: "https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent"
+}
+, locale: "en-US"
+message: "Dialogflow API has not been used in project vestieagent before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+, links {
+  description: "Google developers console API activation"
+  url: "https://console.developers.google.com/apis/api/dialogflow.googleapis.com/overview?project=vestieagent"
+}
+]
+2025-10-16 13:01:51,333 - __main__ - INFO - Respuesta recibida del chatbot
+2025-10-16 13:01:51,333 - __main__ - INFO - Interacción completada en 6.17s
+2025-10-16 13:01:51,334 - __main__ - INFO - Historia actual: 1 mensajes
+2025-10-16 13:07:27,444 - __main__ - INFO - === INICIANDO APLICACIÓN DE CHAT ===
+2025-10-16 13:07:27,445 - __main__ - INFO - Versión con logging detallado para diagnóstico
+2025-10-16 13:07:27,445 - __main__ - INFO - Inicializando ChatApp...
+2025-10-16 13:07:27,445 - dialogflow_client - INFO - Inicializando DialogflowCXChatbot...
+2025-10-16 13:07:27,445 - dialogflow_client - INFO - Variables de entorno cargadas:
+2025-10-16 13:07:27,446 - dialogflow_client - INFO -   PROJECT_ID: hackathonnvidia
+2025-10-16 13:07:27,446 - dialogflow_client - INFO -   LOCATION_ID: us-central1
+2025-10-16 13:07:27,446 - dialogflow_client - INFO -   AGENT_ID: 7af02656-58ba-41fa-af53-4de499ac6a5b
+2025-10-16 13:07:27,447 - dialogflow_client - INFO -   LANGUAGE_CODE: en-us
+2025-10-16 13:07:27,447 - dialogflow_client - INFO -   REQUEST_TIMEOUT: 30s
+2025-10-16 13:07:27,447 - dialogflow_client - INFO -   MAX_RETRIES: 3
+2025-10-16 13:07:27,448 - dialogflow_client - INFO - Agent path construido: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b
+2025-10-16 13:07:27,448 - dialogflow_client - INFO - Inicializando session client...
+2025-10-16 13:07:27,448 - dialogflow_client - INFO - Parseando agent path: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b
+2025-10-16 13:07:27,448 - dialogflow_client - INFO - Location extraída: us-central1
+2025-10-16 13:07:27,449 - dialogflow_client - INFO - Configurando endpoint regional: us-central1-dialogflow.googleapis.com:443
+2025-10-16 13:07:27,449 - dialogflow_client - INFO - Creando SessionsClient...
+2025-10-16 13:07:29,785 - dialogflow_client - INFO - SessionsClient creado correctamente en 2.34s
+2025-10-16 13:07:29,785 - dialogflow_client - INFO - Session path creado: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b/sessions/7d1d2e25-1eb7-4526-a209-74f17d66a5a7
+2025-10-16 13:07:29,786 - dialogflow_client - INFO - DialogflowCXChatbot inicializado correctamente
+2025-10-16 13:07:29,787 - __main__ - INFO - ChatApp inicializada correctamente en 2.34s
+2025-10-16 13:07:29,787 - __main__ - INFO - Creando interfaz Gradio...
+2025-10-16 13:07:29,902 - __main__ - INFO - Interfaz Gradio creada correctamente
+2025-10-16 13:07:29,903 - __main__ - INFO - Lanzando interfaz Gradio...
+2025-10-16 13:07:29,903 - __main__ - INFO - URL: http://127.0.0.1:7860
+2025-10-16 13:07:29,903 - __main__ - INFO - Logs se guardan en: dialogflow_chat.log
+2025-10-16 13:07:43,409 - __main__ - INFO - Limpiando chat y reiniciando sesión...
+2025-10-16 13:07:43,410 - dialogflow_client - INFO - Sesión reiniciada: 7d1d2e25-1eb7-4526-a209-74f17d66a5a7 -> 1f48aec4-7907-4203-98e3-58705a446444
+2025-10-16 13:07:43,410 - __main__ - INFO - Sesión reiniciada correctamente
+2025-10-16 13:07:46,457 - __main__ - INFO - Procesando mensaje del usuario: 'HI' (Historia: 0 mensajes)
+2025-10-16 13:07:46,457 - __main__ - INFO - Enviando mensaje a DialogflowCXChatbot...
+2025-10-16 13:07:46,458 - dialogflow_client - INFO - Procesando mensaje: 'HI'
+2025-10-16 13:07:46,458 - dialogflow_client - INFO - Session path: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b/sessions/1f48aec4-7907-4203-98e3-58705a446444
+2025-10-16 13:07:46,458 - dialogflow_client - WARNING - Sistema Windows detectado - timeout por signal no disponible
+2025-10-16 13:07:46,459 - dialogflow_client - INFO - Enviando request a Dialogflow CX...
+2025-10-16 13:07:48,553 - dialogflow_client - INFO - Respuesta recibida de Dialogflow CX en 2.09s
+2025-10-16 13:07:48,554 - dialogflow_client - INFO - Respuesta procesada: 'Hello! I'm Vestie, a financial expert from Investrio. Investrio is the first hybrid finance app built specifically for solopreneurs like you, designed to manage both personal and business finances in one seamless place. Our goal is to help you reduce financial stress, unlock new opportunities, and build wealth.
+
+I'm really excited to hear your thoughts and feedback on how Investrio can better support you on your business journey!
+
+To start, what’s your biggest financial challenge right now—taxes, budgeting, or cash flow?'
+2025-10-16 13:07:48,554 - __main__ - INFO - Respuesta recibida del chatbot
+2025-10-16 13:07:48,554 - __main__ - INFO - Interacción completada en 2.10s
+2025-10-16 13:07:48,555 - __main__ - INFO - Historia actual: 1 mensajes
+2025-10-16 13:08:04,130 - __main__ - INFO - Procesando mensaje del usuario: 'Its taxes' (Historia: 1 mensajes)
+2025-10-16 13:08:04,130 - __main__ - INFO - Enviando mensaje a DialogflowCXChatbot...
+2025-10-16 13:08:04,131 - dialogflow_client - INFO - Procesando mensaje: 'Its taxes'
+2025-10-16 13:08:04,131 - dialogflow_client - INFO - Session path: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b/sessions/1f48aec4-7907-4203-98e3-58705a446444
+2025-10-16 13:08:04,131 - dialogflow_client - WARNING - Sistema Windows detectado - timeout por signal no disponible
+2025-10-16 13:08:04,131 - dialogflow_client - INFO - Enviando request a Dialogflow CX...
+2025-10-16 13:08:05,363 - dialogflow_client - INFO - Respuesta recibida de Dialogflow CX en 1.23s
+2025-10-16 13:08:05,363 - dialogflow_client - INFO - Respuesta procesada: 'Ah, taxes! That's a common one for solopreneurs, and it can definitely feel overwhelming. But don't worry, I'm here to help make it a bit simpler.
+
+To get started, could you tell me a little more about what specifically about taxes is challenging for you? Are you wondering about deductions, how to set aside money, or something else?'
+2025-10-16 13:08:05,364 - __main__ - INFO - Respuesta recibida del chatbot
+2025-10-16 13:08:05,364 - __main__ - INFO - Interacción completada en 1.23s
+2025-10-16 13:08:05,364 - __main__ - INFO - Historia actual: 2 mensajes
+2025-10-16 14:09:51,042 - __main__ - INFO - === INICIANDO APLICACIÓN DE CHAT ===
+2025-10-16 14:09:51,044 - __main__ - INFO - Versión con logging detallado para diagnóstico
+2025-10-16 14:09:51,044 - __main__ - INFO - Inicializando ChatApp...
+2025-10-16 14:09:51,044 - dialogflow_client - INFO - Inicializando DialogflowCXChatbot...
+2025-10-16 14:09:51,045 - dialogflow_client - INFO - Variables de entorno cargadas:
+2025-10-16 14:09:51,045 - dialogflow_client - INFO -   PROJECT_ID: hackathonnvidia
+2025-10-16 14:09:51,045 - dialogflow_client - INFO -   LOCATION_ID: us-central1
+2025-10-16 14:09:51,045 - dialogflow_client - INFO -   AGENT_ID: 7af02656-58ba-41fa-af53-4de499ac6a5b
+2025-10-16 14:09:51,046 - dialogflow_client - INFO -   LANGUAGE_CODE: en-us
+2025-10-16 14:09:51,046 - dialogflow_client - INFO -   REQUEST_TIMEOUT: 30s
+2025-10-16 14:09:51,046 - dialogflow_client - INFO -   MAX_RETRIES: 3
+2025-10-16 14:09:51,047 - dialogflow_client - INFO - Agent path construido: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b
+2025-10-16 14:09:51,047 - dialogflow_client - INFO - Inicializando session client...
+2025-10-16 14:09:51,047 - dialogflow_client - INFO - Parseando agent path: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b
+2025-10-16 14:09:51,048 - dialogflow_client - INFO - Location extraída: us-central1
+2025-10-16 14:09:51,048 - dialogflow_client - INFO - Configurando endpoint regional: us-central1-dialogflow.googleapis.com:443
+2025-10-16 14:09:51,048 - dialogflow_client - INFO - Creando SessionsClient...
+2025-10-16 14:09:55,749 - dialogflow_client - INFO - SessionsClient creado correctamente en 4.70s
+2025-10-16 14:09:55,750 - dialogflow_client - INFO - Session path creado: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b/sessions/3a0f2097-1095-43a1-93fd-9879c4f58cf9
+2025-10-16 14:09:55,750 - dialogflow_client - INFO - DialogflowCXChatbot inicializado correctamente
+2025-10-16 14:09:55,751 - __main__ - INFO - ChatApp inicializada correctamente en 4.71s
+2025-10-16 14:09:55,751 - __main__ - INFO - Creando interfaz Gradio...
+2025-10-16 14:09:55,900 - __main__ - INFO - Interfaz Gradio creada correctamente
+2025-10-16 14:09:55,901 - __main__ - INFO - Lanzando interfaz Gradio...
+2025-10-16 14:09:55,902 - __main__ - INFO - URL: http://127.0.0.1:7860
+2025-10-16 14:09:55,902 - __main__ - INFO - Logs se guardan en: dialogflow_chat.log
+2025-10-16 14:14:25,144 - __main__ - INFO - Limpiando chat y reiniciando sesión...
+2025-10-16 14:14:25,145 - dialogflow_client - INFO - Sesión reiniciada: 3a0f2097-1095-43a1-93fd-9879c4f58cf9 -> fc336688-eaf6-47e7-a28f-aea4a6193f43
+2025-10-16 14:14:25,145 - __main__ - INFO - Sesión reiniciada correctamente
+2025-10-16 14:14:29,719 - __main__ - INFO - Procesando mensaje del usuario: 'Hi' (Historia: 0 mensajes)
+2025-10-16 14:14:29,720 - __main__ - INFO - Enviando mensaje a DialogflowCXChatbot...
+2025-10-16 14:14:29,720 - dialogflow_client - INFO - Procesando mensaje: 'Hi'
+2025-10-16 14:14:29,720 - dialogflow_client - INFO - Session path: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b/sessions/fc336688-eaf6-47e7-a28f-aea4a6193f43
+2025-10-16 14:14:29,720 - dialogflow_client - WARNING - Sistema Windows detectado - timeout por signal no disponible
+2025-10-16 14:14:29,721 - dialogflow_client - INFO - Enviando request a Dialogflow CX...
+2025-10-16 14:14:32,129 - dialogflow_client - INFO - Respuesta recibida de Dialogflow CX en 2.41s
+2025-10-16 14:14:32,130 - dialogflow_client - INFO - Respuesta procesada: 'Hi there! I'm Vestie, a financial expert from Investrio. We're building the first hybrid finance app specifically for solopreneurs like you, designed to manage both personal and business finances in one seamless place. Our goal is to help you reduce financial stress, unlock new opportunities, and build wealth.
+
+I'm really excited to hear your thoughts and feedback on how Investrio can best support you on your business journey!
+
+To get started, what’s your biggest financial challenge right now—taxes, budgeting, or cash flow? Or perhaps something else entirely?'
+2025-10-16 14:14:32,130 - __main__ - INFO - Respuesta recibida del chatbot
+2025-10-16 14:14:32,131 - __main__ - INFO - Interacción completada en 2.41s
+2025-10-16 14:14:32,131 - __main__ - INFO - Historia actual: 1 mensajes
+2025-10-16 14:14:52,956 - __main__ - INFO - Procesando mensaje del usuario: 'I am really struglging with taxes. Any advice on deductible expenses?' (Historia: 1 mensajes)
+2025-10-16 14:14:52,956 - __main__ - INFO - Enviando mensaje a DialogflowCXChatbot...
+2025-10-16 14:14:52,957 - dialogflow_client - INFO - Procesando mensaje: 'I am really struglging with taxes. Any advice on deductible expenses?'
+2025-10-16 14:14:52,957 - dialogflow_client - INFO - Session path: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b/sessions/fc336688-eaf6-47e7-a28f-aea4a6193f43
+2025-10-16 14:14:52,957 - dialogflow_client - WARNING - Sistema Windows detectado - timeout por signal no disponible
+2025-10-16 14:14:52,958 - dialogflow_client - INFO - Enviando request a Dialogflow CX...
+2025-10-16 14:14:53,966 - dialogflow_client - INFO - Respuesta recibida de Dialogflow CX en 1.01s
+2025-10-16 14:14:53,966 - dialogflow_client - INFO - Respuesta procesada: 'I hear you! Taxes can definitely be a tricky area for solopreneurs. The good news is that there are many deductible expenses that can help reduce your taxable income.
+
+To give you the best advice, could you tell me a little more about your business? For example, what kind of business do you operate? This will help me narrow down some common deductions that might apply to you.'
+2025-10-16 14:14:53,966 - __main__ - INFO - Respuesta recibida del chatbot
+2025-10-16 14:14:53,967 - __main__ - INFO - Interacción completada en 1.01s
+2025-10-16 14:14:53,967 - __main__ - INFO - Historia actual: 2 mensajes
+2025-10-16 14:15:07,961 - __main__ - INFO - Procesando mensaje del usuario: 'I run a consultancy agency' (Historia: 2 mensajes)
+2025-10-16 14:15:07,962 - __main__ - INFO - Enviando mensaje a DialogflowCXChatbot...
+2025-10-16 14:15:07,964 - dialogflow_client - INFO - Procesando mensaje: 'I run a consultancy agency'
+2025-10-16 14:15:07,964 - dialogflow_client - INFO - Session path: projects/hackathonnvidia/locations/us-central1/agents/7af02656-58ba-41fa-af53-4de499ac6a5b/sessions/fc336688-eaf6-47e7-a28f-aea4a6193f43
+2025-10-16 14:15:07,964 - dialogflow_client - WARNING - Sistema Windows detectado - timeout por signal no disponible
+2025-10-16 14:15:07,965 - dialogflow_client - INFO - Enviando request a Dialogflow CX...
+2025-10-16 14:15:12,868 - dialogflow_client - INFO - Respuesta recibida de Dialogflow CX en 4.90s
+2025-10-16 14:15:12,869 - dialogflow_client - INFO - Respuesta procesada: 'That's great! Consultancy agencies often have a good number of deductible expenses. Here are a few common ones that could apply to your business:
+
+*   **Professional Fees:** You can deduct fees paid to other professionals who help your business, like tax preparers, lawyers, or even other consultants you might hire for specific projects.
+*   **Marketing and Advertising:** All your marketing efforts are deductible! This includes things like website expenses (hosting, design, SEO services), public relations consultants, and even business cards.
+*   **Office Expenses:** If you have a home office, you might be able to deduct a portion of your rent, utilities, and other home-related expenses. If you have a separate office space, those costs are fully deductible.
+*   **Travel and Meals:** Business-related travel and a portion of your business meals can also be deducted.
+*   **Supplies and Equipment:** Any supplies or equipment you use for your consultancy, from pens and paper to computers and software, are generally deductible.
+
+Remember, the key is that the expense must be "ordinary and necessary" for your business. This means it's common and helpful for your type of business.
+
+Does this give you a good starting point? We can dive deeper into any of these categories if you'd like!'
+2025-10-16 14:15:12,869 - __main__ - INFO - Respuesta recibida del chatbot
+2025-10-16 14:15:12,870 - __main__ - INFO - Interacción completada en 4.91s
+2025-10-16 14:15:12,870 - __main__ - INFO - Historia actual: 3 mensajes
