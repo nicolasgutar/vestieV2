@@ -1,5 +1,4 @@
 import os
-import logging
 
 # Configuración de timeouts y reintentos
 REQUEST_TIMEOUT = 30  # Timeout en segundos para requests a Dialogflow CX
@@ -14,56 +13,50 @@ LOG_TO_CONSOLE = True # Mostrar logs en consola
 # Configuración de la aplicación
 DEBUG_MODE = True    # Modo debug para logging extra detallado
 
+# Configuración del servicio de user_conversations
+# Cambia la URL si ejecutas el servicio en otro puerto/host. Ej: http://127.0.0.1:8000
+USER_CONVERSATIONS_URL = os.getenv('USER_CONVERSATIONS_URL', 'http://127.0.0.1:8000')
+USER_CONVERSATIONS_TIMEOUT = int(os.getenv('USER_CONVERSATIONS_TIMEOUT', '5'))  # segundos
+NOTIFY_USER_CONVERSATIONS = True  # Habilita/deshabilita las notificaciones al servicio
+
 DEMO_USER_DATA = {
     "user_id": "user_12345",
     "name": "María García",
     "email": "maria.garcia@example.com",
     "membership_level": "premium",
-    "preferred_language": "es",
+    "business_industry": "Technology",
     "location": "Medellín",
-    "account_created": "2023-06-15",
-    "last_purchase_date": "2024-10-10",
-    "total_purchases": 15,
-    "loyalty_points": 450
+    "account_created": "2023-06-15"
 }
 
 # You can also use different user profiles for testing
 DEMO_USER_PROFILES = {
     "basic_user": {
         "user_id": "user_67890",
-        "name": "John Doe",
+        "name": "Laura",
         "email": "john.doe@example.com",
         "membership_level": "basic",
-        "preferred_language": "en",
+        "business_industry": "Retail",
         "location": "New York",
-        "account_created": "2024-01-10",
-        "last_purchase_date": None,
-        "total_purchases": 0,
-        "loyalty_points": 0
+        "account_created": "2024-01-10"
     },
     "premium_user": {
         "user_id": "user_12345",
-        "name": "María García",
+        "name": "Sean",
         "email": "maria.garcia@example.com",
         "membership_level": "premium",
-        "preferred_language": "es",
-        "location": "Medellín",
-        "account_created": "2023-06-15",
-        "last_purchase_date": "2024-10-10",
-        "total_purchases": 15,
-        "loyalty_points": 450
+        "business_industry": "Technology",
+        "location": "Florida",
+        "account_created": "2023-06-15"
     },
-    "vip_user": {
+    "business_user": {
         "user_id": "user_54321",
-        "name": "Sophie Chen",
+        "name": "Joyce",
         "email": "sophie.chen@example.com",
-        "membership_level": "vip",
-        "preferred_language": "en",
-        "location": "Singapore",
-        "account_created": "2022-03-20",
-        "last_purchase_date": "2024-10-16",
-        "total_purchases": 87,
-        "loyalty_points": 2340
+        "membership_level": "premium",
+        "business_industry": "Finance",
+        "location": "Washington",
+        "account_created": "2022-03-20"
     }
 }
 

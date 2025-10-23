@@ -3,3 +3,8 @@ gradio==4.7.1
 python-dotenv==1.0.0
 python-multipart>=0.0.6
 protobuf>=4.21.0
+fastapi
+uvicorn[standard]
+pydantic
+requests
+pydantic[email]
